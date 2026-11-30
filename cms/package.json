@@ -1,0 +1,30 @@
+{
+  "name": "success-solution-expert-cms",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "generate:importmap": "payload generate:importmap",
+    "generate:types": "payload generate:types"
+  },
+  "dependencies": {
+    "payload": "3.60.0",
+    "@payloadcms/next": "3.60.0",
+    "@payloadcms/db-postgres": "3.60.0",
+    "next": "15.4.10",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "graphql": "^16.11.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
