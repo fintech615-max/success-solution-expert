@@ -1,7 +1,7 @@
 export default function ViewWebsite() {
   return (
     <a
-      href="https://success-solution-expert.fintech615.workers.dev/"
+      href="/"
       target="_blank"
       rel="noopener noreferrer"
       style={{
