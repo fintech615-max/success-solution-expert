@@ -2,3 +2,22 @@
 !.env.example
 node_modules/
 .next/
+
+# Private environment variables
+.env
+.env.*
+.env*
+!.env.example
+
+# Local backups
+*.bak
+*.backup
+*backup*
+
+# Local media storage
+/media/
+
+# Generated files
+.next/
+node_modules/
+*.tsbuildinfo
